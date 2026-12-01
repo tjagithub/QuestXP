@@ -9,7 +9,7 @@ A World of Warcraft: Forever addon that shows what your quests are worth in XP.
 
 ## Install
 
-Download this repository as a ZIP, or clone it, into `World of Warcraft/_forever_/Interface/AddOns/QuestXP`, then restart the game.
+Clone this repository into `World of Warcraft/_forever_/Interface/AddOns/QuestXP`, or download it as a ZIP and rename the extracted `QuestXP-main` folder to `QuestXP`. Then restart the game.
 
 ## Notes
 
