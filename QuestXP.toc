@@ -1,0 +1,7 @@
+## Interface: 16001
+## Title: Quest XP
+## Notes: Shows quest XP as a share of your level, the level after turning everything in, and pending quest XP on the XP bar.
+## Version: 0.1.0
+## SavedVariables: QuestXPDB
+
+QuestXP.lua
